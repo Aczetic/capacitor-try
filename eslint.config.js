@@ -8,7 +8,6 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 export default defineConfig([
   globalIgnores(['dist']),
   {
-    'react-hooks/set-state-in-effect':'warn',
     files: ['**/*.{ts,tsx}'],
     extends: [
       js.configs.recommended,
